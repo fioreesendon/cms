@@ -1,13 +1,10 @@
 # Define the line ending behavior of the different file extensions
 # Set default behavior, in case users don't have core.autocrlf set.
 * text text=auto eol=lf
-
 # Declare files that will always have CRLF line endings on checkout.
 *.bat eol=crlf
-
 # Declare files that will always have LF line endings on checkout.
 *.pem eol=lf
-
 # Denote all files that are truly binary and should not be modified.
 *.png binary
 *.jpg binary
@@ -30,7 +27,7 @@
 *.gz binary
 *.bz2 binary
 *.7z binary
-*.zip binary
+*.zip filter=lfs diff=lfs merge=lfs -text
 *.webm binary
 *.mp4 binary
 *.ogv binary
